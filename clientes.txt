@@ -1,0 +1,9 @@
+chavez,6871770634,Hombre,22
+lidia,6871234567,Mujer,22
+jose,6871221234,Hombre,100,Semanal,Efectivo,2026-04-06,200
+alexis parra,7897890789,Hombre,16,Anual,Tarjeta,2026-04-06,4000
+anahiz,0987654321,Hombre,22,Mensual,Efectivo,2026-04-06,500
+jeily,6871234567,Mujer,12,Anual,Tarjeta,2026-04-08,4000
+gael,0987654321,Hombre,16,Semanal,Efectivo,2026-04-08,200
+jton,0987654321,Mujer,89,Semanal,Tarjeta,2026-04-11,200
+gael,0987654321,Otro,20,Semanal,Efectivo,2026-04-13,200
